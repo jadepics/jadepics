@@ -7,9 +7,9 @@ Sono una studentessa magistrale di **Ingegneria Informatica** presso l'**Univers
 ## Linguaggi più usati
 
 <!-- LANGUAGES_START -->
-- **Python**: 64.9%
-- **Java**: 23.6%
-- **C**: 7.5%
+- **Python**: 65.7%
+- **Java**: 23.1%
+- **C**: 7.4%
 - **Shell**: 1.2%
 - **Cuda**: 1.1%
 - **Go**: 0.8%
